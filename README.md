@@ -13,7 +13,7 @@ Uma aplicação web simples para detecção de rostos em imagens usando a biblio
 ## 📋 Pré-requisitos
 
 - Navegador web moderno (Chrome, Firefox, Safari, Edge)
-- Conexão com a internet (para carregar a biblioteca tracking.js via CDN)
+- Nenhuma dependência externa - funciona completamente offline!
 
 ## 🔧 Como Usar
 
@@ -67,7 +67,7 @@ A aplicação usa o `ObjectTracker` do tracking.js configurado para:
 
 - A precisão da detecção depende da qualidade da imagem
 - Funciona melhor com rostos frontais e bem iluminados
-- Requer conexão com internet para carregar a biblioteca tracking.js
+- A biblioteca tracking.js está incluída localmente (funciona offline)
 
 ## 📱 Compatibilidade
 
